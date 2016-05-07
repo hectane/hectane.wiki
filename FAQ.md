@@ -44,6 +44,13 @@ Yes, please check the [releases page](https://github.com/hectane/hectane/release
 **Does Hectane run on OS X?**  
 Yes, it most likely does. However, this configuration is neither tested nor officially supported. This may change in the future, depending on interest.
 
+**Do you have package for [insert Linux distro]?**  
+Maybe. We provide a [PPA for Hectane](https://launchpad.net/~hectane/+archive/ubuntu/hectane), allowing Ubuntu users to install the package using:
+
+    sudo apt-add-repository -y ppa:hectane/hectane
+    sudo apt-get update
+    sudo apt-get install -y hectane
+
 **How do I secure the HTTP API?**  
 Use the `-tls-cert` and `-tls-key` options in conjunction with `-username` and `-password` to provide HTTP basic authentication over TLS.
 
