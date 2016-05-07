@@ -2,3 +2,5 @@ Hectane is both a Go package providing an SMTP queue for sending emails and a st
 
 - [Using Hectane in a Go application](Hectane Package)
 - [Using Hectane in another language or on a server](Hectane Daemon)
+
+Have a question? Check out the [FAQ](FAQ).
