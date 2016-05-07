@@ -1,0 +1,1 @@
+Hectane is both a Go package providing an SMTP queue for sending emails and a standalone daemon that exposes this functionality via an HTTP API.
