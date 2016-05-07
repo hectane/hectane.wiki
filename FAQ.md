@@ -51,6 +51,8 @@ Maybe. We provide a [PPA for Hectane](https://launchpad.net/~hectane/+archive/ub
     sudo apt-get update
     sudo apt-get install -y hectane
 
+For other distros, please consult your packaging system.
+
 **How do I secure the HTTP API?**  
 Use the `-tls-cert` and `-tls-key` options in conjunction with `-username` and `-password` to provide HTTP basic authentication over TLS.
 
