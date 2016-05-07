@@ -10,7 +10,7 @@ No, Hectane currently accepts mail for delivery _only_ through its HTTP API. How
 No, Hectane assumes the role of Postfix when it comes to sending email.
 
 **Isn't sending email correctly very difficult?**  
-Yes. Hectane was carefully designed to follow [RFC 5321](https://tools.ietf.org/html/rfc5321) wherever reasonably possible. This includes looking up MX records, attempting to deliver to hosts according to priority, and retrying delivery. (A slightly different algorithm is used for delivery retry than the one recommended in the RFC.)
+Yes. Hectane was carefully designed to follow [RFC 5321](https://tools.ietf.org/html/rfc5321) wherever reasonably possible. This includes looking up MX records, delivering to hosts according to priority, A record fallback, and delivery retry. (A slightly different algorithm is used for delivery retry than the one recommended in the RFC.)
 
 ### Hectane Package
 
