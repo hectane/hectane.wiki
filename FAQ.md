@@ -6,9 +6,6 @@ No, Hectane is an SMTP _client_. It communicates with SMTP servers to facilitate
 **Can Hectane be used as an SMTP client?**  
 No, Hectane currently accepts mail for delivery _only_ through its HTTP API. However, if you are writing an application in Go, you can [use the mail queue directly](Hectane Package).
 
-**Do you have installers for Windows?**  
-Yes, please check the [releases page](https://github.com/hectane/hectane/releases). Both x86 and x86_64 binaries are included in the installer.
-
 ### Hectane Package
 
 **How do I include an attachment?**  
@@ -41,5 +38,25 @@ Binary files must be base64-encoded before being attached:
 
 ### Hectane Daemon
 
+**Do you have installers for Windows?**  
+Yes, please check the [releases page](https://github.com/hectane/hectane/releases). Both x86 and x86_64 binaries are included in the installer.
+
 **Does Hectane run on OS X?**  
 Yes, it most likely does. However, this configuration is neither tested nor officially supported. This may change in the future, depending on interest.
+
+**How do I secure the HTTP API?**  
+Use the `-tls-cert` and `-tls-key` options in conjunction with `-username` and `-password` to provide HTTP basic authentication over TLS.
+
+**Is it safe to specify `-password` on the command-line?**  
+Not likely. Instead, use the `-config` option to specify a filename and use that file to store the password.
+
+**What does the configuration file look like?**  
+The file is in JSON format and is split into three sections:
+
+    {
+        "api": {},
+        "log": {},
+        "queue": {}
+    }
+
+The `Config` type in each [package](https://godoc.org/github.com/hectane/hectane) lists the accepted values.
