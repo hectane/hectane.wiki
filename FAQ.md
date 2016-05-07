@@ -12,6 +12,9 @@ No, Hectane assumes the role of Postfix when it comes to sending email.
 **Isn't sending email correctly very difficult?**  
 Yes. Hectane was carefully designed to follow [RFC 5321](https://tools.ietf.org/html/rfc5321) wherever reasonably possible. This includes looking up MX records, delivering to hosts according to priority, A record fallback, and delivery retry. (A slightly different algorithm is used for delivery retry than the one recommended in the RFC.)
 
+**Why does Hectane need a storage directory?**  
+Because SMTP does not guarantee immediate delivery. If the Hectane daemon were shut down before a message was able to be delivered, the message would be forever lost. The storage directory persists the messages until they can be delivered.
+
 ### Hectane Package
 
 **How do I include an attachment?**  
