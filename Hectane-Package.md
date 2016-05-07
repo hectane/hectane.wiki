@@ -23,7 +23,7 @@ Using Hectane in a Go application to send emails is extremely easy.
 
         q.Stop()
 
-   _Note: the call to `Stop()` will block until all queues are shut down._
+   _Note: the call to `Stop()` will block until all individual host queues are shut down._
 
 ### Sending Emails
 
@@ -37,7 +37,7 @@ Using Hectane in a Go application to send emails is extremely easy.
             From:    "me@example.com",
             To:      []string{"you@example.com"},
             Subject: "Test Email",
-            Text:    "This is a test email being delivered.",
+            Text:    "This is a test.",
         }
 
 3. Convert the email into `queue.Message` instances, using the queue's storage to write them to disk:
