@@ -48,7 +48,9 @@ Yes, it most likely does. However, this configuration is neither tested nor offi
 Use the `-tls-cert` and `-tls-key` options in conjunction with `-username` and `-password` to provide HTTP basic authentication over TLS.
 
 **Is it safe to specify `-password` on the command-line?**  
-Not likely. Instead, use the `-config` option to specify a filename and use that file to store the password.
+Not likely. Instead, use the `-config` option to specify a filename and use that file to store the password:
+
+    {"api": {"password": "12345678"}}
 
 **What does the configuration file look like?**  
 The file is in JSON format and is split into three sections:
