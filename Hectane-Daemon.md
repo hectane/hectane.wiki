@@ -17,6 +17,7 @@ The application recognizes the following options (all of which are optional):
 
 - `-bind` - address to bind to (in the format `host:port` - default is `:8025`)
 - `-config` - JSON file containing configuration
+- `-cors-origin` - origin to use for CORS headers
 - `-debug` - show debug log messages
 - `-directory` - storage location for emails awaiting delivery
 - `-disable-ssl-verification` - disables verification of server SSL certificates
