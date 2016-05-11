@@ -3,7 +3,7 @@
 **Does Hectane receive emails?**  
 No, Hectane is an email _client_. It communicates with SMTP servers to facilitate the delivery of emails.
 
-**Can Hectane be used as an SMTP server?**  
+**Can Hectane be used as an SMTP relay?**  
 No, Hectane currently accepts mail for delivery _only_ through its HTTP API. However, if you are writing an application in Go, you can [use the mail queue directly](Hectane Package).
 
 **Do I still need Postfix?**  
